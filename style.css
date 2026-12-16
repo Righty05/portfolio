@@ -572,3 +572,92 @@ a:focus-visible {
         text-align: left;
     }
 }
+
+
+/* Kontaktside */
+
+.contact-page {
+    text-align: center;
+    padding: 80px 20px 70px;
+    border-bottom: 1px solid var(--purple);
+}
+
+.contact-page h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.contact-intro {
+    max-width: 500px;
+    margin: 0 auto 60px;
+
+    color: var(--gray);
+    font-size: 18px;
+}
+
+
+/* E-mailkort */
+
+.email-card {
+    background-color: var(--card);
+    border-radius: 35px;
+
+    max-width: 510px;
+    margin: auto;
+    padding: 30px 20px 50px;
+}
+
+.email-icon {
+    width: 42px;
+    height: 42px;
+    color: #b483e0;
+    margin-bottom: 15px;
+}
+
+.email-card h3 {
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.email-card a {
+    color: #b483e0;
+    font-size: 26px;
+    overflow-wrap: anywhere;
+}
+
+.email-card a:hover {
+    text-decoration: underline;
+}
+
+
+/* Kontaktside - Mobil */
+
+@media (max-width: 768px) {
+
+    .contact-page {
+        padding: 50px 20px;
+    }
+
+    .contact-page h2 {
+        font-size: 28px;
+    }
+
+    .contact-intro {
+        font-size: 16px;
+        margin-bottom: 35px;
+    }
+
+    .email-card {
+        padding: 25px 15px 35px;
+        border-radius: 20px;
+    }
+
+    .email-card h3 {
+        font-size: 22px;
+    }
+
+    .email-card a {
+        font-size: 20px;
+    }
+}
