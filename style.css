@@ -344,9 +344,7 @@ a:focus-visible {
 }
 
 
-/* =========================
-   Projektside - Mobil
-========================= */
+/* Projektside - Mobil */
 
 @media (max-width: 768px) {
 
@@ -391,4 +389,186 @@ a:focus-visible {
 
 .button:disabled:hover {
     background-color: var(--purple);
+}
+
+
+/* Om mig - Introduktion */
+
+.about-section {
+    padding: 80px 7% 90px;
+    border-bottom: 1px solid var(--purple);
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    align-items: center;
+    gap: 80px;
+
+    max-width: 1200px;
+    margin: auto;
+}
+
+.about-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 4.7;
+    object-fit: cover;
+
+    background-color: #333333;
+    border-radius: 10px;
+}
+
+.about-text h2 {
+    color: var(--white);
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.about-title {
+    color: #b483e0;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.about-text p {
+    margin-bottom: 12px;
+}
+
+
+/* Interesser og kompetencer */
+
+.skills-section {
+    padding: 80px 20px 100px;
+    border-bottom: 1px solid var(--purple);
+}
+
+.skills-section h2 {
+    text-align: center;
+    margin-bottom: 80px;
+    font-size: 36px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 70px;
+
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+/* Genbrugelige kort */
+
+.about-card {
+    background-color: var(--card);
+    padding: 25px 30px;
+    border-radius: 10px;
+    min-height: 160px;
+}
+
+.about-card h3 {
+    font-size: 22px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.about-card p {
+    color: var(--gray);
+    font-size: 16px;
+}
+
+
+/* Uddannelse og erfaring */
+
+.education-section {
+    padding: 80px 20px 100px;
+    border-bottom: 1px solid var(--purple);
+}
+
+.education-section h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 80px;
+}
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 70px;
+
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Placering af det tredje kort */
+
+.education-grid .about-card:last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 70px) / 2);
+}
+
+.education-grid .about-card:last-child h3 {
+    text-align: center;
+}
+
+
+/* Om mig - Mobil */
+
+@media (max-width: 768px) {
+
+    .about-section {
+        padding: 40px 20px 60px;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-image {
+        max-width: 350px;
+        margin: auto;
+    }
+
+    .about-text h2 {
+        font-size: 28px;
+    }
+
+    .about-title {
+        font-size: 18px;
+    }
+
+    .skills-section,
+    .education-section {
+        padding: 50px 20px 60px;
+    }
+
+    .skills-section h2,
+    .education-section h2 {
+        font-size: 28px;
+        margin-bottom: 35px;
+    }
+
+    .skills-grid,
+    .education-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .about-card {
+        min-height: auto;
+        padding: 25px;
+    }
+
+    .education-grid .about-card:last-child {
+        grid-column: auto;
+        width: 100%;
+    }
+
+    .education-grid .about-card:last-child h3 {
+        text-align: left;
+    }
 }
