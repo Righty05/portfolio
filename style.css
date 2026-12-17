@@ -661,3 +661,11 @@ a:focus-visible {
         font-size: 20px;
     }
 }
+
+.project-description > p:not(.project-category) {
+    margin-bottom: 15px;
+}
+
+.project-description .button {
+    margin-top: 20px;
+}
