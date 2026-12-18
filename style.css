@@ -669,3 +669,21 @@ a:focus-visible {
 .project-description .button {
     margin-top: 20px;
 }
+
+
+/* Ekstra projektbilleder */
+
+.extra-images {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.extra-images img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    background-color: var(--card);
+    border-radius: 8px;
+}
